@@ -10,11 +10,7 @@ rights: Linked from licensed Platform, image By Acme Telephoto - The Gastonia
 source_url: https://www.youtube.com/watch?v=KebqkQIzdBw
 image: /assets/images/Mercury-Theatre-Radio-Rehearsal-1938.jpg
 image_alt: The cast of the Mercury Theatre on the Air performing
-embed_url: <iframe width="560" height="315"
-  src="https://www.youtube.com/embed/KebqkQIzdBw?si=qVyJMNmqV8kZFI4v"
-  title="YouTube video player" frameborder="0" allow="accelerometer; autoplay;
-  clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-  referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+embed_url: https://www.youtube.com/embed/KebqkQIzdBw?si=qVyJMNmqV8kZFI4v
 tags:
   - 1930s, Dracula, Orson Welles
 ---
